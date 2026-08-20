@@ -54,3 +54,4 @@ State is the most important factor in predicting EV sales
 The Random Forest model demonstrated strong predictive performance, achieving an R² score of approximately 0.93.
 
 The insights above should be updated based on the actual results obtained from the dataset.
+I also created an interactive Power BI dashboard to visualize the EV sales data and identify important trends and patterns.
